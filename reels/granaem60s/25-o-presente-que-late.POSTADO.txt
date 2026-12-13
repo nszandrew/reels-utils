@@ -1,2 +1,6 @@
-status: em andamento
-inicio: 2026-12-13 21:51 (UTC)
+status: postado
+data: 2026-12-13 18:53 (Brasília)
+media_id: 18104329346449822
+permalink: (ainda não no cache do Windsor; buscar pelo media_id na próxima leitura)
+video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/25-o-presente-que-late.mp4
+story: sim (media_id 18159416638554219)
