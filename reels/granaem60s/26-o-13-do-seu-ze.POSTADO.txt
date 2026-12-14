@@ -1,2 +1,6 @@
-status: em andamento
-inicio: 2026-12-14 18:52 (Brasília)
+status: postado
+data: 2026-12-14 18:54 (Brasília)
+media_id: 17921956680540280
+permalink: (ainda não no cache do Windsor; buscar pelo media_id na próxima leitura)
+video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/26-o-13-do-seu-ze.mp4
+story: sim (media_id 18169060279499317)
