@@ -1,6 +1,6 @@
 status: postado
 data: 2026-12-15 18:53 (Brasília)
-media_id: (a chamada deu timeout no cliente, mas o histórico de ações do Windsor confirma sucesso às 21:53:36Z; buscar media_id/permalink na próxima leitura)
-permalink: (ainda não no cache do Windsor)
+media_id: 18655641784008614
+permalink: https://www.instagram.com/reel/Dg_Cav3ulUZ/
 video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/27-o-salario-da-vo.mp4
 story: sim (media_id 18222310084315309)
