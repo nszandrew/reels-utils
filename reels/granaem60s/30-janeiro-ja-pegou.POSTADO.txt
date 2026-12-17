@@ -1,2 +1,6 @@
-status: em andamento
-inicio: 2026-12-17 18:51 BRT
+status: postado
+data: 2026-12-17 18:53 BRT (21:53:04Z, confirmado pelo histórico de ações do Windsor; create_video_post deu timeout no cliente)
+media_id: pendente (cache do Windsor ainda não mostra o post)
+permalink: pendente
+url: https://nszandrew.github.io/reels-utils/reels/granaem60s/30-janeiro-ja-pegou.mp4
+story: sim (media_id 18032145740705653)
