@@ -1,6 +1,6 @@
 status: postado
 data: 2026-12-16 18:53 (Brasília)
-media_id: (create_video_post deu timeout no cliente; o histórico de ações do Windsor confirma sucesso às 21:53:32Z; buscar media_id/permalink na próxima leitura)
-permalink: (ainda não no cache do Windsor)
+media_id: 18118093766619402
+permalink: https://www.instagram.com/reel/DhBnOMExgdf/
 video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/28-a-conta-do-casal.mp4
 story: sim (media_id 18104015804085146)

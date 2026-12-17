@@ -1,2 +1,6 @@
-status: em andamento
-inicio: 2026-12-17 12:21 (Brasília)
+status: postado
+data: 2026-12-17 12:23 (Brasília), post das 12h
+media_id: 18059734292820378
+permalink: (ainda não no cache do Windsor)
+video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/29-morar-sozinho.mp4
+story: sim (media_id 18085000586727685)
