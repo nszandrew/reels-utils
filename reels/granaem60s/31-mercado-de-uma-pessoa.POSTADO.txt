@@ -1,6 +1,6 @@
 status: postado
 data: 18/12/2026 12:21 (BRT) - 15:21:09Z - post das 12h
 media_id: 17928923826450431
-permalink: pendente (cache do Windsor ainda não mostra o post)
+permalink: https://www.instagram.com/reel/DhGD6sipQ42/
 url: https://nszandrew.github.io/reels-utils/reels/granaem60s/31-mercado-de-uma-pessoa.mp4
-story: chamada uma vez, deu timeout no cliente; ainda não aparece no histórico do Windsor (não repetido)
+story: sim (confirmado no histórico do Windsor, 15:22:28Z)

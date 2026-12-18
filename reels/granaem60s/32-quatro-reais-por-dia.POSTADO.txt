@@ -1,2 +1,6 @@
-status: em andamento
-inicio: 18/12/2026 18:53 (BRT) - 21:52:03Z
+status: postado
+data: 18/12/2026 18:53 (BRT) - 21:53:42Z - post das 19h
+media_id: 18148395457590697
+permalink: pendente (cache do Windsor ainda não mostra o post)
+url: https://nszandrew.github.io/reels-utils/reels/granaem60s/32-quatro-reais-por-dia.mp4
+story: sim (media_id 17972375556227899)
