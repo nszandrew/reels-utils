@@ -1,2 +1,6 @@
-status: em andamento
-inicio: 2026-12-19T21:51:54Z (UTC)
+status: postado
+data: 19/12/2026 18:52 (BRT) - 21:52:38Z - post das 19h
+media_id: 18396229495227637
+permalink: https://www.instagram.com/reel/DhJVi81RVKt/
+url: https://nszandrew.github.io/reels-utils/reels/granaem60s/33-duas-mil-fraldas.mp4
+story: sim (media_id 18108970901021682)
