@@ -1,6 +1,6 @@
 status: postado
 data: 20/12/2026 18:54 (BRT)
 media_id: 18162224581520156
-permalink: (cache do Windsor ainda sem o post; conferir na proxima leitura)
+permalink: https://www.instagram.com/reel/DhL6brUSI_T/
 video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/34-vinte-e-dois-mil-pro-seu-filho.mp4
 story: sim (media_id 17878006581695760)
