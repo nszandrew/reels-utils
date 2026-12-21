@@ -1,6 +1,6 @@
 status: postado
 data: 21/12/2026 18:53 (BRT)
 media_id: 17988781640900930
-permalink: (cache do Windsor ainda sem o post; conferir na proxima leitura)
+permalink: https://www.instagram.com/reel/DhOfK0xP1oq/
 video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/35-ver-a-mae-no-natal.mp4
 story: sim (media_id 18124881422277848)
