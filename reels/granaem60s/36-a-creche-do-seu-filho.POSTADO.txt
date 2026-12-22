@@ -1,6 +1,6 @@
 status: postado
 data: 22/12/2026 18:53 (BRT)
 media_id: 18114817601355906
-permalink: pendente (Windsor ainda não mostrou)
+permalink: https://www.instagram.com/reel/DhRD-jwBaXr/
 video_url: https://nszandrew.github.io/reels-utils/reels/granaem60s/36-a-creche-do-seu-filho.mp4
 story: sim (media_id 18137333236884502)
